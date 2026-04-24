@@ -1,0 +1,10 @@
+Model Comparison Summary
+========================
+
+                 model  cv_pr_auc_mean  test_accuracy  test_precision  test_recall  test_f1  test_pr_auc
+   Logistic Regression        0.254648       0.836667        0.000000     0.000000 0.000000     0.276659
+         Random Forest        0.219119       0.836667        0.000000     0.000000 0.000000     0.240240
+         Decision Tree        0.188195       0.826667        0.285714     0.040816 0.071429     0.208694
+Balanced Random Forest        0.199572       0.810000        0.100000     0.020408 0.033898     0.175902
+
+Best model by PR-AUC: Logistic Regression
